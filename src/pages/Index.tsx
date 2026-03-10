@@ -56,9 +56,9 @@ const Index = () => {
             <a href="#how" className="hover:text-foreground transition-colors">How It Works</a>
             <a href="#stats" className="hover:text-foreground transition-colors">Results</a>
           </div>
-          <button className="rounded-lg bg-primary px-5 py-2 text-sm font-semibold text-primary-foreground transition-all hover:opacity-90" style={{ boxShadow: "var(--shadow-glow)" }}>
+          <Link to="/auth" className="rounded-lg bg-primary px-5 py-2 text-sm font-semibold text-primary-foreground transition-all hover:opacity-90" style={{ boxShadow: "var(--shadow-glow)" }}>
             Get Started
-          </button>
+          </Link>
         </div>
       </nav>
 
