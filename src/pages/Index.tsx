@@ -1,4 +1,5 @@
 import { Briefcase, Brain, Target, Users, Zap, BarChart3, Shield, ArrowRight, ChevronRight } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const features = [
   {
