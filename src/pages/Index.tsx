@@ -1,4 +1,5 @@
 import { Briefcase, Brain, Target, Users, Zap, BarChart3, Shield, ArrowRight, ChevronRight } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const features = [
   {
@@ -55,9 +56,9 @@ const Index = () => {
             <a href="#how" className="hover:text-foreground transition-colors">How It Works</a>
             <a href="#stats" className="hover:text-foreground transition-colors">Results</a>
           </div>
-          <button className="rounded-lg bg-primary px-5 py-2 text-sm font-semibold text-primary-foreground transition-all hover:opacity-90" style={{ boxShadow: "var(--shadow-glow)" }}>
+          <Link to="/auth" className="rounded-lg bg-primary px-5 py-2 text-sm font-semibold text-primary-foreground transition-all hover:opacity-90" style={{ boxShadow: "var(--shadow-glow)" }}>
             Get Started
-          </button>
+          </Link>
         </div>
       </nav>
 
@@ -82,10 +83,10 @@ const Index = () => {
             A smart recruitment system that uses priority-weighted algorithms to connect the right candidates with the right opportunities — faster and fairer.
           </p>
           <div className="animate-slide-up-delay-2 mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
-            <button className="group flex items-center gap-2 rounded-lg px-8 py-3.5 text-sm font-semibold text-primary-foreground transition-all hover:opacity-90" style={{ background: "var(--gradient-primary)", boxShadow: "var(--shadow-glow)" }}>
+            <Link to="/auth" className="group flex items-center gap-2 rounded-lg px-8 py-3.5 text-sm font-semibold text-primary-foreground transition-all hover:opacity-90" style={{ background: "var(--gradient-primary)", boxShadow: "var(--shadow-glow)" }}>
               Start Matching
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-            </button>
+            </Link>
             <button className="flex items-center gap-2 rounded-lg border border-border px-8 py-3.5 text-sm font-semibold text-foreground hover:bg-secondary transition-colors">
               View Demo
             </button>
@@ -164,10 +165,10 @@ const Index = () => {
             <div className="relative z-10">
               <h2 className="font-display text-3xl lg:text-4xl font-bold text-foreground">Ready to Transform Hiring?</h2>
               <p className="mt-4 text-muted-foreground max-w-lg mx-auto">Join thousands of companies and candidates using priority-aware intelligence to find the perfect match.</p>
-              <button className="mt-8 group inline-flex items-center gap-2 rounded-lg px-8 py-3.5 text-sm font-semibold text-primary-foreground transition-all hover:opacity-90" style={{ background: "var(--gradient-primary)", boxShadow: "var(--shadow-glow)" }}>
+              <Link to="/auth" className="mt-8 group inline-flex items-center gap-2 rounded-lg px-8 py-3.5 text-sm font-semibold text-primary-foreground transition-all hover:opacity-90" style={{ background: "var(--gradient-primary)", boxShadow: "var(--shadow-glow)" }}>
                 Get Started Free
                 <ChevronRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-              </button>
+              </Link>
             </div>
           </div>
         </div>
