@@ -83,10 +83,10 @@ const Index = () => {
             A smart recruitment system that uses priority-weighted algorithms to connect the right candidates with the right opportunities — faster and fairer.
           </p>
           <div className="animate-slide-up-delay-2 mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
-            <button className="group flex items-center gap-2 rounded-lg px-8 py-3.5 text-sm font-semibold text-primary-foreground transition-all hover:opacity-90" style={{ background: "var(--gradient-primary)", boxShadow: "var(--shadow-glow)" }}>
+            <Link to="/auth" className="group flex items-center gap-2 rounded-lg px-8 py-3.5 text-sm font-semibold text-primary-foreground transition-all hover:opacity-90" style={{ background: "var(--gradient-primary)", boxShadow: "var(--shadow-glow)" }}>
               Start Matching
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-            </button>
+            </Link>
             <button className="flex items-center gap-2 rounded-lg border border-border px-8 py-3.5 text-sm font-semibold text-foreground hover:bg-secondary transition-colors">
               View Demo
             </button>
