@@ -165,10 +165,10 @@ const Index = () => {
             <div className="relative z-10">
               <h2 className="font-display text-3xl lg:text-4xl font-bold text-foreground">Ready to Transform Hiring?</h2>
               <p className="mt-4 text-muted-foreground max-w-lg mx-auto">Join thousands of companies and candidates using priority-aware intelligence to find the perfect match.</p>
-              <button className="mt-8 group inline-flex items-center gap-2 rounded-lg px-8 py-3.5 text-sm font-semibold text-primary-foreground transition-all hover:opacity-90" style={{ background: "var(--gradient-primary)", boxShadow: "var(--shadow-glow)" }}>
+              <Link to="/auth" className="mt-8 group inline-flex items-center gap-2 rounded-lg px-8 py-3.5 text-sm font-semibold text-primary-foreground transition-all hover:opacity-90" style={{ background: "var(--gradient-primary)", boxShadow: "var(--shadow-glow)" }}>
                 Get Started Free
                 <ChevronRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-              </button>
+              </Link>
             </div>
           </div>
         </div>
